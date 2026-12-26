@@ -20,7 +20,7 @@ This is a demo copy of a real client project. The agency, contact details, logo 
 
 ## Built with
 
-Cloudflare Workers, D1 (database), KV (pictures) and plain JavaScript, with no framework. Card payments use the Thawani gateway in test mode. Built with AI-assisted coding.
+Cloudflare Workers, D1 (database), KV (pictures) and plain JavaScript, with no framework. Card payments use the Thawani gateway in test mode.
 
 ## Run it on your computer
 
