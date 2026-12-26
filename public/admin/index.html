@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e3236">
+<title>لوحة التحكم | مكتب المثال</title>
+<link rel="icon" href="/assets/img/favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/admin/manifest.webmanifest">
+<link rel="stylesheet" href="/admin/admin.css?v=10">
+</head>
+<body>
+<div id="app" aria-live="polite"><div class="boot"><img src="/assets/img/logo-mark.webp" alt="" width="118" height="38"></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="confirm" class="confirm">
+  <form method="dialog">
+    <p id="confirm-text"></p>
+    <div class="confirm-actions">
+      <button value="cancel" class="btn btn-ghost">إلغاء</button>
+      <button value="ok" class="btn btn-danger" id="confirm-ok">حذف</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="link-ready" class="confirm">
+  <form method="dialog">
+    <p>رابط الدفع جاهز. أرسله للعميل على واتساب، أو انسخه وأرسله بالطريقة اللي تناسبك.</p>
+    <input id="link-ready-url" readonly dir="ltr" aria-label="رابط الدفع" onfocus="this.select()">
+    <div class="confirm-actions stack">
+      <a id="link-ready-wa" class="btn btn-wa" href="#" target="_blank" rel="noopener">إرسال للعميل على واتساب</a>
+      <button type="button" id="link-ready-copy" class="btn btn-ghost">نسخ الرابط</button>
+      <button value="close" class="btn btn-ghost">إغلاق</button>
+    </div>
+  </form>
+</dialog>
+<script src="/admin/admin.js?v=18" defer></script>
+</body>
+</html>

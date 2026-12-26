@@ -1,0 +1,26 @@
+// صور وجهات سياحية للعرض العام في الرئيسية (أرسلها المكتب)
+// [الملف، المدينة بالعربي، الدولة بالعربي، المدينة بالإنجليزي، الدولة بالإنجليزي]
+export const DESTINATIONS = [
+  ['istanbul', 'إسطنبول', 'تركيا', 'Istanbul', 'Turkey'],
+  ['bali', 'بالي', 'إندونيسيا', 'Bali', 'Indonesia'],
+  ['maldives', 'المالديف', '', 'Maldives', ''],
+  ['paris', 'باريس', 'فرنسا', 'Paris', 'France'],
+  ['london', 'لندن', 'المملكة المتحدة', 'London', 'United Kingdom'],
+  ['giza', 'أهرامات الجيزة', 'مصر', 'Giza Pyramids', 'Egypt'],
+  ['petra', 'البتراء', 'الأردن', 'Petra', 'Jordan'],
+  ['kyoto', 'كيوتو', 'اليابان', 'Kyoto', 'Japan'],
+  ['himeji', 'هيميجي', 'اليابان', 'Himeji', 'Japan'],
+  ['seoul', 'سيول', 'كوريا الجنوبية', 'Seoul', 'South Korea'],
+  ['venice', 'البندقية', 'إيطاليا', 'Venice', 'Italy'],
+  ['seville', 'إشبيلية', 'إسبانيا', 'Seville', 'Spain'],
+  ['moscow', 'موسكو', 'روسيا', 'Moscow', 'Russia'],
+  ['agra', 'تاج محل', 'الهند', 'Taj Mahal', 'India'],
+  ['great-wall', 'سور الصين العظيم', 'الصين', 'Great Wall', 'China'],
+  ['china-water-town', 'المدن المائية', 'الصين', 'Water towns', 'China'],
+  ['da-nang', 'دا نانغ', 'فيتنام', 'Da Nang', 'Vietnam'],
+  ['palawan', 'بالاوان', 'الفلبين', 'Palawan', 'Philippines'],
+  ['bora-bora', 'بورا بورا', 'بولينيزيا الفرنسية', 'Bora Bora', 'French Polynesia'],
+  ['red-sea', 'البحر الأحمر', 'مصر', 'Red Sea', 'Egypt'],
+  ['alexandria', 'الإسكندرية', 'مصر', 'Alexandria', 'Egypt'],
+  ['johannesburg', 'جوهانسبرغ', 'جنوب أفريقيا', 'Johannesburg', 'South Africa'],
+];

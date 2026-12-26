@@ -1,0 +1,40 @@
+{
+  // موقع مكتب المثال للسفر والسياحة — Cloudflare Workers (الخطة المجانية)
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "travel-agency-website-demo",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // الملفات الثابتة (الخطوط، الشعار، لوحة التحكم)
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+
+  // قاعدة البيانات: الباقات، العروض، الحجوزات، التقييمات، الإعدادات
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "travel-db",
+      "database_id": "REPLACE_WITH_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  // تخزين الصور المرفوعة من لوحة التحكم
+  "kv_namespaces": [
+    { "binding": "IMAGES", "id": "REPLACE_WITH_KV_ID" }
+  ],
+
+
+  "vars": {
+    // بعد ربط الدومين: اكتب هنا رابط الموقع، مثال "https://travel.example"
+    "SITE_URL": "",
+    // بعد توثيق الدومين في Resend: غيّره إلى مثال "Demo Travel Agency <contact@example.com>"
+    "MAIL_FROM": "Demo Travel Agency <onboarding@resend.dev>",
+    "THAWANI_MODE": "test"
+  },
+
+  "observability": { "enabled": true }
+}
